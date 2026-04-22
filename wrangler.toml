@@ -1,0 +1,11 @@
+name = "cf-r2-file-share"
+main = "src/index.js"
+compatibility_date = "2026-04-16"
+
+# Create the bucket before deploying:
+#   npx wrangler r2 bucket create cf-r2-file-share
+#
+# Zero Trust / Access can protect /upload and /admin outside this app.
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "cf-r2-file-share"
